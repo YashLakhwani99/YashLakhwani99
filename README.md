@@ -10,10 +10,10 @@ M.Sc. Computer Science (Autonomous Systems) at the **University of Stuttgart** �
 - **Self-service Azure platform** (NestJS): subscription and VNet/Subnet provisioning that cut turnaround from **3–4 days to 10–15 minutes**, plus reusable GitHub Actions CI/CD (OIDC, security gates) for Azure Container Apps.
 
 ### Tech I work with
-**AI / LLM:** Azure OpenAI · LangGraph · LangChain · LangSmith · MCP · RAG · Azure AI Search · PyTorch
-**Backend:** Python · FastAPI · Pydantic · TypeScript · NestJS · SQL
-**Cloud & DevOps:** Azure · Terraform · Docker · Kubernetes · Helm · GitHub Actions · JFrog Artifactory
-**Also:** Flutter · Firebase (earlier mobile work, see the repos below)
+- **AI / LLM:** Azure OpenAI · LangGraph · LangChain · LangSmith · MCP · RAG · Azure AI Search · PyTorch
+- **Backend:** Python · FastAPI · Pydantic · TypeScript · NestJS · SQL
+- **Cloud & DevOps:** Azure · Terraform · Docker · Kubernetes · Helm · GitHub Actions · JFrog Artifactory
+- **Also:** Flutter · Firebase (earlier mobile work, see the repos below)
 
 ### Get in touch
 [LinkedIn](https://www.linkedin.com/in/yash-lakhwani99) · yashlakhwani.deutschland@gmail.com
