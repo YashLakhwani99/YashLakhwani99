@@ -2,7 +2,7 @@
 
 # Hi, I'm Yash Lakhwani 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=AI+Engineer+%C2%B7+LLM+agents+%26+MCP+servers;Self-service+cloud+platforms+on+Azure;M.Sc.+Computer+Science+%40+Uni+Stuttgart;Open+to+full-time+AI+engineering+roles" alt="AI Engineer, LLM agents and MCP servers, self-service cloud platforms on Azure" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=AI+Engineer+%C2%B7+LLM+agents+%26+MCP+servers;Self-service+cloud+platforms+on+Azure;M.Sc.+Computer+Science+%40+Uni+Stuttgart;Open+to+AI+engineering+roles" alt="AI Engineer, LLM agents and MCP servers, self-service cloud platforms on Azure" />
 
 </div>
 
